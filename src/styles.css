@@ -154,3 +154,11 @@
     color: var(--color-foreground);
   }
 }
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0b0c11;
+  overflow: hidden;
+}

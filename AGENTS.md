@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Game
+- The SMASHDOWN game lives in src/game (imported as-is from the user's upload); keep its logic unchanged. Why: user asked not to change the game.
+- src/routes/index.tsx loads GameApp via React.lazy inside <ClientOnly>. Why: three.js and DOM code must not run during SSR.
